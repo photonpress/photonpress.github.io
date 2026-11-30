@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhotonPress Studio: free tools and guides</title>
+<meta name="description" content="Small, free tools and clear how-to guides from PhotonPress Studio.">
+<link rel="stylesheet" href="site.css"></head>
+<body><main class="wrap">
+<p><a class="brand" href="./">Photon<span>Press</span> Studio</a></p>
+<h1>Free tools and guides</h1>
+<p>Small calculators, converters and checklists that do one job well.</p>
+<ul class="list" id="pages"><li>New tools are on the way.</li></ul>
+</main>
+<script>
+fetch("pages.json").then(r => r.ok ? r.json() : []).then(list => {
+  if (!list.length) return;
+  const ul = document.getElementById("pages"); ul.textContent = "";
+  for (const p of list) {
+    const li = document.createElement("li"), a = document.createElement("a");
+    a.href = "./" + encodeURIComponent(p) + "/";
+    a.textContent = p.replace(/-/g, " ").replace(/^./, c => c.toUpperCase());
+    li.append(a); ul.append(li);
+  }
+}).catch(() => {});
+</script></body></html>
