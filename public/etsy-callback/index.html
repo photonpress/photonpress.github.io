@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Etsy connection</title><link rel="stylesheet" href="../site.css"></head>
+<body><main class="wrap">
+<h1>Etsy connection</h1>
+<p id="msg">Nothing to show.</p>
+<p><input id="url" readonly style="width:100%"></p>
+<p><button id="copy" hidden>Copy</button></p>
+<p class="updated">This page only shows the one-time code Etsy sends back after you approve your own app.
+Nothing is stored or sent anywhere.</p>
+</main>
+<script>
+const q = new URLSearchParams(location.search);
+const msg = document.getElementById("msg"), box = document.getElementById("url"), btn = document.getElementById("copy");
+if (q.get("error")) {
+  msg.textContent = "Etsy returned an error: " + q.get("error") + " " + (q.get("error_description") || "");
+} else if (q.get("code")) {
+  msg.textContent = "Approved. Give this address to AgentCo (it expires in a few minutes):";
+  box.value = location.href; btn.hidden = false;
+  btn.onclick = () => navigator.clipboard.writeText(location.href).then(() => btn.textContent = "Copied");
+}
+</script></body></html>
