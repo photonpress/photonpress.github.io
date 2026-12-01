@@ -1,1 +1,16 @@
-["fabric-yardage-converter-metres-to-yards-inches-to-centimetr", "handmade-product-pricing-calculator-materials-time-f"]
+[
+ {
+  "title": "Fabric Yardage Converter: Metres to Yards, Inches to Centimetres, and Cut-List Totals",
+  "description": "Free fabric yardage calculator: enter cut pieces and bolt width, get total yards and metres, plus inch, cm, metre and yard conversion.",
+  "path": "/fabric-yardage-converter-metres-to-yards-inches-to-centimetr/",
+  "kind": "tool",
+  "updated": "2026-12-01"
+ },
+ {
+  "title": "Handmade Product Pricing Calculator: Materials, Time, Fees and Profit Margin",
+  "description": "",
+  "path": "/handmade-product-pricing-calculator-materials-time-f/",
+  "kind": "tool",
+  "updated": "2026-12-01"
+ }
+]
