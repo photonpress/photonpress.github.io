@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Raised Bed Soil Calculator: Cubic Metres, Cubic Feet, Litres and Bag Count | PhotonPress</title><meta name="description" content="Raised bed soil calculator: enter bed size in cm, m, in or ft to get m³, ft³, yd³, litres, bag count, settling allowance and a mix-ratio splitter."><link rel="canonical" href="https://photonpress.github.io/raised-bed-soil-calculator-cubic-metres-cubic-feet-litres-an/"><link rel="icon" href="/assets/mark.svg" type="image/svg+xml"><meta property="og:title" content="Raised Bed Soil Calculator: Cubic Metres, Cubic Feet, Litres and Bag Count | PhotonPress"><meta property="og:description" content="Raised bed soil calculator: enter bed size in cm, m, in or ft to get m³, ft³, yd³, litres, bag count, settling allowance and a mix-ratio splitter."><meta property="og:image" content="https://photonpress.github.io/assets/logo.svg"><meta property="og:url" content="https://photonpress.github.io/raised-bed-soil-calculator-cubic-metres-cubic-feet-litres-an/"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/site.css"></head><body><header class="site-header"><div class="wrap nav"><a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="34" height="34"><span>Photon<b>Press</b></span></a><nav><a href="/shop/">Shop</a><a href="/guides/">Gift guides</a><a href="/tools/" aria-current="page">Free tools</a><a href="/about/">About</a></nav><a class="btn small" href="https://www.etsy.com/shop/PhotonPress" rel="noopener">Etsy shop &rarr;</a></div></header><section class="page"><div class="wrap narrow"><div class="crumbs"><a href="/tools/">Free tools</a></div><main class="article"><h1>Raised Bed Soil Calculator: Cubic Metres, Cubic Feet, Litres and Bag Count</h1><style>.tool{max-width:760px;font-family:system-ui,sans-serif;line-height:1.4}.tool .bed{border:1px solid #bbb;border-radius:6px;padding:8px;margin:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}.tool label{display:flex;flex-direction:column;font-size:.85rem;gap:2px}.tool input[type=number],.tool input[type=text]{width:6.5rem;padding:4px}.tool .dim{display:flex;gap:4px}.tool table{border-collapse:collapse;margin:8px 0;width:100%}.tool th,.tool td{border:1px solid #ccc;padding:4px 6px;text-align:right;font-size:.9rem}.tool th:first-child,.tool td:first-child{text-align:left}.tool fieldset{margin:12px 0;border:1px solid #bbb;border-radius:6px}.tool .row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin:6px 0}.tool .note{font-size:.85rem;color:#444}</style>
+<p>Enter each raised bed's length, width and <strong>fill depth</strong> (how deep the soil will be, not the wall height). Add as many beds as you like, set a settling allowance and a bag size, and get one shopping total. Bag sizes and mix ratios are your own inputs; this page does not recommend any product or recipe.</p>
+<div class='tool'>
+<h2>Beds</h2>
+<div id='beds'></div>
+<button type='button' id='add'>Add another bed</button>
+<fieldset><legend>Allowance and bag size</legend>
+<div class='row'>
+<label>Settling allowance (%)<input type='number' id='settle' min='0' step='any' value='10'></label>
+<label>Bag size<input type='number' id='bagsize' min='0' step='any' value='40'></label>
+<label>Bag unit<select id='bagunit'><option value='L'>litres</option><option value='cuft'>cubic feet</option><option value='usgal'>US gallons</option><option value='ukgal'>UK gallons</option><option value='m3'>cubic metres</option></select></label>
+</div>
+<p class='note'>Check whether the bag label states loose or compacted volume. If compacted, you may need more bags than the number shown.</p>
+</fieldset>
+<h2>Total soil volume</h2>
+<div id='out' aria-live='polite'></div>
+<div id='bagout' aria-live='polite'></div>
+<fieldset><legend>Mix-ratio splitter (optional)</legend>
+<p class='note'>Enter parts for each component (any numbers; 3 and 1 means 3:1). Set parts to 0 to ignore a row. The starting values are placeholders, not a recommendation. The split applies to the total including your settling allowance.</p>
+<div class='row'><label>Component 1<input type='text' id='mn1' value='Topsoil'></label><label>Parts<input type='number' id='mp1' min='0' step='any' value='1'></label></div>
+<div class='row'><label>Component 2<input type='text' id='mn2' value='Compost'></label><label>Parts<input type='number' id='mp2' min='0' step='any' value='1'></label></div>
+<div class='row'><label>Component 3<input type='text' id='mn3' value='Other'></label><label>Parts<input type='number' id='mp3' min='0' step='any' value='1'></label></div>
+<div id='mixout' aria-live='polite'></div>
+</fieldset>
+</div>
+<h2>Worked example: 2.4 m × 1.2 m bed filled to 30 cm</h2>
+<ol>
+<li>Put everything in the same unit: 30 cm = 0.30 m.</li>
+<li>Volume = length × width × depth = 2.4 × 1.2 × 0.30. First 2.4 × 1.2 = 2.88 m², then 2.88 × 0.30 = <strong>0.864 m³</strong>.</li>
+<li>Litres: 0.864 × 1000 = <strong>864 L</strong>.</li>
+<li>Other units: 0.864 × 35.3147 = 30.51 ft³, and 0.864 × 1.30795 = 1.130 yd³.</li>
+<li>Add 10% for settling: 0.864 × 1.10 = <strong>0.9504 m³</strong> = 950.4 L = 33.56 ft³ = 1.243 yd³.</li>
+<li>Bag count, always rounded up: 950.4 ÷ 40 L = 23.76, so <strong>24 bags</strong> of 40 L. With 50 L bags, 950.4 ÷ 50 = 19.008, so <strong>20 bags</strong>. With 1.5 ft³ bags, 33.56 ÷ 1.5 = 22.38, so <strong>23 bags</strong>.</li>
+<li>Mix split, for example 3 parts to 1 part: 950.4 × 3/4 = 712.8 L and 950.4 × 1/4 = 237.6 L.</li>
+</ol>
+<h3>Imperial example: a 4 ft × 8 ft bed, 12 in deep</h3>
+<p>12 in = 1 ft, so 4 × 8 × 1 = 32 ft³ (about 906 L, or 1.19 yd³). With 10% settling that is 35.2 ft³. With 1.5 ft³ bags, 35.2 ÷ 1.5 = 23.47, so 24 bags.</p>
+<h2>Conversions used</h2>
+<ul>
+<li>1 m³ = 1000 L = 35.3147 ft³ = 1.30795 yd³</li>
+<li>1 ft³ ≈ 28.3168 L (1000 ÷ 35.3147)</li>
+<li>1 US gallon = 3.78541 L; 1 UK (imperial) gallon = 4.54609 L. US and UK quarts and gallons differ, so pick the right one for your bag.</li>
+</ul>
+<h2>Notes</h2>
+<ul>
+<li>The settling allowance is a user-set percentage, not a measured figure. Change it to suit your materials.</li>
+<li>Results assume a simple rectangular bed with a flat fill surface. For irregular shapes, split the bed into rectangles and enter each as its own bed.</li>
+<li>Bag labels may state loose or compacted volume, and the stated size may be approximate. Check the label before buying.</li>
+</ul>
+<script type='module'>
+const U={cm:0.01,m:1,in:0.0254,ft:0.3048};
+const FT3=35.3147,YD3=1.30795;
+const BAGL={L:1,cuft:1000/FT3,usgal:3.78541,ukgal:4.54609,m3:1000};
+const $=id=>document.getElementById(id);
+function el(tag,attrs,text){const e=document.createElement(tag);if(attrs)for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!==undefined)e.textContent=text;return e;}
+function fmt(x,d){return x.toLocaleString(undefined,{maximumFractionDigits:d,minimumFractionDigits:0});}
+function unitSel(label,def){const s=el('select',{'aria-label':label});['cm','m','in','ft'].forEach(u=>{const o=el('option',{value:u},u);if(u===def)o.selected=true;s.appendChild(o);});return s;}
+function numIn(label,val){return el('input',{type:'number',min:'0',step:'any',inputmode:'decimal','aria-label':label,value:String(val)});}
+function table(head,body){const t=el('table');const thead=el('thead');const hr=el('tr');head.forEach(h=>hr.appendChild(el('th',null,h)));thead.appendChild(hr);t.appendChild(thead);const tb=el('tbody');body.forEach(r=>{const tr=el('tr');r.forEach(c=>tr.appendChild(el('td',null,c)));tb.appendChild(tr);});t.appendChild(tb);return t;}
+const rows=[];
+const bedsBox=$('beds');
+function renumber(){rows.forEach((r,i)=>{r.title.textContent='Bed '+(i+1);});}
+function addBed(d){
+ const r={f:[]};
+ r.root=el('div',{class:'bed'});
+ r.title=el('strong',null,'Bed');
+ r.root.appendChild(r.title);
+ [['Length',d[0],d[1]],['Width',d[2],d[3]],['Depth',d[4],d[5]]].forEach(x=>{
+  const lab=el('label',null,x[0]);
+  const box=el('div',{class:'dim'});
+  const inp=numIn(x[0],x[1]);
+  const sel=unitSel(x[0]+' unit',x[2]);
+  box.appendChild(inp);box.appendChild(sel);lab.appendChild(box);
+  r.root.appendChild(lab);
+  r.f.push({inp:inp,sel:sel});
+ });
+ const ql=el('label',null,'Identical beds');
+ r.q=numIn('Number of identical beds',1);
+ r.q.step='1';r.q.min='1';
+ ql.appendChild(r.q);r.root.appendChild(ql);
+ r.out=el('span',{class:'note'},'');
+ r.root.appendChild(r.out);
+ const rm=el('button',{type:'button'},'Remove');
+ rm.addEventListener('click',()=>{if(rows.length>1){rows.splice(rows.indexOf(r),1);r.root.remove();renumber();calc();}});
+ r.root.appendChild(rm);
+ rows.push(r);bedsBox.appendChild(r.root);renumber();
+}
+function calc(){
+ let base=0,n=0;
+ rows.forEach(r=>{
+  const m=r.f.map(x=>parseFloat(x.inp.value)*U[x.sel.value]);
+  const q=Math.max(1,Math.floor(parseFloat(r.q.value)||1));
+  const v=m[0]*m[1]*m[2];
+  if(isFinite(v)&&v>0){base+=v*q;n++;r.out.textContent=fmt(v*1000,1)+' L per bed'+(q>1?' × '+q:'');}
+  else{r.out.textContent='Enter values above zero';}
+ });
+ let p=parseFloat($('settle').value);
+ if(!isFinite(p)||p<0)p=0;
+ const total=base*(1+p/100);
+ const out=$('out'),bagout=$('bagout'),mixout=$('mixout');
+ if(n===0){
+  out.replaceChildren(el('p',null,'Enter length, width and depth above zero for at least one bed.'));
+  bagout.replaceChildren();mixout.replaceChildren();return;
+ }
+ const line=(label,v)=>[label,fmt(v,3),fmt(v*FT3,2),fmt(v*YD3,3),fmt(v*1000,1)];
+ out.replaceChildren(table(['','m³','ft³','yd³','Litres'],[line('Soil volume, no allowance',base),line('With '+fmt(p,2)+'% settling (buy this)',total)]));
+ const size=parseFloat($('bagsize').value);
+ const bagL=size*BAGL[$('bagunit').value];
+ const bagBox=[];
+ if(isFinite(bagL)&&bagL>0){
+  const bags=Math.ceil(total*1000/bagL-1e-9);
+  const bagsBase=Math.ceil(base*1000/bagL-1e-9);
+  const left=bags*bagL-total*1000;
+  bagBox.push(el('p',null,'Bags needed with allowance: '+bags+' (exact: '+fmt(total*1000/bagL,2)+'). Without allowance: '+bagsBase+'.'));
+  bagBox.push(el('p',{class:'note'},'Each bag = '+fmt(bagL,2)+' L. Spare after buying '+bags+' bags: about '+fmt(Math.max(0,left),1)+' L.'));
+ }else{bagBox.push(el('p',null,'Enter a bag size above zero to get a bag count.'));}
+ bagout.replaceChildren(...bagBox);
+ const comps=[];
+ let sum=0;
+ for(let i=1;i<=3;i++){
+  let parts=parseFloat($('mp'+i).value);
+  if(!isFinite(parts)||parts<0)parts=0;
+  const name=$('mn'+i).value.trim()||('Component '+i);
+  comps.push({name:name,parts:parts});sum+=parts;
+ }
+ if(sum>0){
+  const body=comps.filter(c=>c.parts>0).map(c=>{
+   const v=total*c.parts/sum;
+   return [c.name,fmt(100*c.parts/sum,1)+'%',fmt(v*1000,1),fmt(v,3),fmt(v*FT3,2),(isFinite(bagL)&&bagL>0)?fmt(v*1000/bagL,2):'-'];
+  });
+  mixout.replaceChildren(table(['Component','Share','Litres','m³','ft³','Bags of chosen size'],body));
+ }else{mixout.replaceChildren(el('p',{class:'note'},'Enter parts above zero for at least one component.'));}
+}
+addBed([2.4,'m',1.2,'m',30,'cm']);
+$('add').addEventListener('click',()=>{addBed([1,'m',1,'m',30,'cm']);calc();});
+document.querySelector('.tool').addEventListener('input',calc);
+document.querySelector('.tool').addEventListener('change',calc);
+calc();
+</script>
+<p class="updated">Updated 2026-12-02</p></main></div></section><footer class="site-footer"><div class="wrap"><div class="foot"><div><a class="brand" href="/" style="color:#fff"><img src="/assets/mark.svg" alt="" width="30" height="30"><span>Photon<b>Press</b></span></a><p>Original type-led tees, mugs, ornaments and printable planners. Printed to order in the US, sold on Etsy.</p></div><div><h4>Shop</h4><ul><li><a href="/shop/#apparel">Apparel</a></li><li><a href="/shop/#gifts">Mugs &amp; ornaments</a></li><li><a href="/shop/#printables">Printables</a></li><li><a href="https://www.etsy.com/shop/PhotonPress" rel="noopener">Our Etsy shop</a></li></ul></div><div><h4>PhotonPress</h4><ul><li><a href="/guides/">Gift guides</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li></ul></div></div><p class="fine">&copy; 2026 PhotonPress. The term &#x27;Etsy&#x27; is a trademark of Etsy, Inc. This site uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p></div></footer></body></html>
