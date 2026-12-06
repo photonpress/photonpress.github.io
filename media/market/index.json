@@ -21,11 +21,13 @@
    "pine trees"
   ],
   "main_tag": "christmas",
-  "description": "Bring a little stillness to your tree with this round design Christmas design. A deep indigo sky holds a large, softly glowing cream moon, while layered snowy pines frame a clearing where a lone stag lifts its head toward the light.",
+  "description": "Bring a little stillness to your tree with this design. A deep indigo sky holds a large, softly glowing cream moon, while layered snowy pines frame a clearing where a lone stag lifts its head toward the light.",
   "default_color": "#ffffff",
   "phrase": "hush",
   "product": "ornament",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103120973"
+  }
  },
  {
   "id": 60,
@@ -49,16 +51,18 @@
    "pine trees"
   ],
   "main_tag": "first cabin",
-  "description": "Mark the first Christmas in a new cabin or home with a small design design that tells the story in one picture. A doe and her fawn walk a snowy path beneath a huge amber moon rising over a ridge of dark pines, while a forest-green and burgundy dusk fades to gold on the horizon.",
+  "description": "Mark the first Christmas in a new cabin or home with a design that tells the story in one picture. A doe and her fawn walk a snowy path beneath a huge amber moon rising over a ridge of dark pines, while a forest-green and burgundy dusk fades to gold on the horizon.",
   "default_color": "#ffffff",
   "phrase": "",
   "product": "ornament",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123369"
+  }
  },
  {
   "id": 59,
   "file": "photonpress-59.png",
-  "title": "Northern Evergreen / Winter Cabin Collection",
+  "title": "Northern Evergreen Winter Cabin Collection",
   "tags": [
    "northern evergreen",
    "winter cabin",
@@ -79,14 +83,16 @@
   "main_tag": "northern evergreen",
   "description": "Bring a little quiet luxury to your winter wardrobe with this Northern Evergreen design. A graceful doe steps through layered pines and drifting snow, printed in warm ivory with a soft gold accent on a deep forest green design.",
   "default_color": "#1F3A2E",
-  "phrase": "northern evergreen / winter cabin collection",
+  "phrase": "northern evergreen winter cabin collection",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123371"
+  }
  },
  {
   "id": 57,
   "file": "photonpress-57.png",
-  "title": "Peace On / The Pines - Winter Pine Forest Stag",
+  "title": "Peace On The Pines - Winter Pine Forest Stag",
   "tags": [
    "cabin",
    "christmas",
@@ -105,16 +111,18 @@
    "deer"
   ],
   "main_tag": "cabin",
-  "description": "Bring a little midnight stillness to your holiday wardrobe. This design design features an elegant round badge with a thin double gold ring, a snowy pine hillside, a big cream moon and a stag glancing back over its shoulder, finished with fine scattered stars.",
+  "description": "Bring a little midnight stillness to your holiday wardrobe. This design features an elegant round badge with a thin double gold ring, a snowy pine hillside, a big cream moon and a stag glancing back over its shoulder, finished with fine scattered stars.",
   "default_color": "#14213D",
-  "phrase": "peace on / the pines",
+  "phrase": "peace on the pines",
   "product": "sweatshirt",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123373"
+  }
  },
  {
   "id": 54,
   "file": "photonpress-54.png",
-  "title": "Warm Winter Wishes / Season Of Quiet Woods",
+  "title": "Warm Winter Wishes Season Of Quiet Woods",
   "tags": [
    "christmas",
    "stag",
@@ -133,16 +141,18 @@
    "snowy night"
   ],
   "main_tag": "christmas",
-  "description": "Keep your holiday look calm and refined with this design design, made for adults who like their Christmas style quiet and elegant. A tall arched window frames a winter woodland, where a stag with gold-tipped antlers stands before layered cream pines, a slim gold moon and softly falling snow.",
+  "description": "Keep your holiday look calm and refined with this design, made for adults who like their Christmas style quiet and elegant. A tall arched window frames a winter woodland, where a stag with gold-tipped antlers stands before layered cream pines, a slim gold moon and softly falling snow.",
   "default_color": "#1F3D2B",
-  "phrase": "warm winter wishes / season of quiet woods",
+  "phrase": "warm winter wishes season of quiet woods",
   "product": "sweatshirt",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123374"
+  }
  },
  {
   "id": 48,
   "file": "photonpress-48.png",
-  "title": "Newly Minted Dad / Running On Lullabies - New Dad",
+  "title": "Newly Minted Dad Running On Lullabies",
   "tags": [
    "new dad",
    "new dad gift",
@@ -158,16 +168,18 @@
    "new parent gift"
   ],
   "main_tag": "new dad",
-  "description": "Those first winter weeks with a newborn are tired, tender and full of soft late-night songs. This design design is a gentle, understated nod to all of it.",
+  "description": "Those first winter weeks with a newborn are tired, tender and full of soft late-night songs. This design is a gentle, understated nod to all of it.",
   "default_color": "#22303C",
-  "phrase": "newly minted dad / running on lullabies",
+  "phrase": "newly minted dad running on lullabies",
   "product": "sweatshirt",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123375"
+  }
  },
  {
   "id": 47,
   "file": "photonpress-47.png",
-  "title": "Snow Day / Energy - Winter",
+  "title": "Snow Day Energy",
   "tags": [
    "snow day",
    "retro winter",
@@ -185,14 +197,16 @@
   "main_tag": "snow day",
   "description": "Nothing beats the giddy feeling of waking up to a snow day with nowhere to be. This cozy design brings that feeling to your chest in rounded, groovy 70s lettering, warm orange and cream on a deep chocolate brown garment for a retro look that stands out.",
   "default_color": "#3B2A20",
-  "phrase": "snow day / energy",
+  "phrase": "snow day energy",
   "product": "hoodie",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123376"
+  }
  },
  {
   "id": 36,
   "file": "photonpress-36.png",
-  "title": "Good / Purrs / Only / Cat Dad Club - Cat Dad",
+  "title": "Good Purrs Only Cat Dad Club",
   "tags": [
    "cat dad",
    "good purrs only",
@@ -210,14 +224,16 @@
   "main_tag": "cat dad",
   "description": "Meet your new favourite cozy-season layer. This cat dad design pairs a playful pun with a warm, groovy 70s look: chunky retro lettering in sunset orange and golden yellow on a deep chocolate brown design, finished with a small 'cat dad club' line underneath.",
   "default_color": "#3B2A20",
-  "phrase": "good / purrs / only / cat dad club",
+  "phrase": "good purrs only cat dad club",
   "product": "hoodie",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123377"
+  }
  },
  {
   "id": 34,
   "file": "photonpress-34.png",
-  "title": "Burp Cloth / Shoulder / Certified / Dad - New Dad",
+  "title": "Burp Cloth Shoulder Certified Dad",
   "tags": [
    "new dad",
    "first time dad",
@@ -236,14 +252,16 @@
   "main_tag": "new dad",
   "description": "Wear the badge every new dad earns within the first week: a burp cloth on the shoulder. This bold block design turns spit-up survival into a proud title, with big, chunky lettering in cream and golden yellow on deep navy that is easy to read from across the room.",
   "default_color": "#1F2A44",
-  "phrase": "burp cloth / shoulder / certified / dad",
+  "phrase": "burp cloth shoulder certified dad",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123378"
+  }
  },
  {
   "id": 28,
   "file": "photonpress-28.png",
-  "title": "Forty, / Gracefully Unbothered / Est. 40 Years Of",
+  "title": "Forty, Gracefully Unbothered",
   "tags": [
    "40th birthday gift",
    "turning 40",
@@ -259,16 +277,18 @@
    "40th party"
   ],
   "main_tag": "40th birthday gift",
-  "description": "Turning 40 is a win, and this design design design says it with calm, confident style. The large back print reads 'Forty, gracefully unbothered' in flowing script, finished with a fine gold rule and a small line of refined lettering.",
+  "description": "Turning 40 is a win, and this design says it with calm, confident style. The large back print reads 'Forty, gracefully unbothered' in flowing script, finished with a fine gold rule and a small line of refined lettering.",
   "default_color": "#1F2A37",
-  "phrase": "forty, / gracefully unbothered / est. 40 years of good taste",
+  "phrase": "forty, gracefully unbothered est. 40 years of good taste",
   "product": "zip_hoodie",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123379"
+  }
  },
  {
   "id": 26,
   "file": "photonpress-26.png",
-  "title": "Cat Dad / Rent Paid In Purrs - Cat Dad",
+  "title": "Cat Dad Rent Paid In Purrs",
   "tags": [
    "cat dad",
    "funny cat dad",
@@ -286,14 +306,16 @@
   "main_tag": "cat dad",
   "description": "Every cat dad knows who really runs the house. This bold block design says it loud: Cat Dad, Rent Paid in Purrs.",
   "default_color": "#1F2933",
-  "phrase": "cat dad / rent paid in purrs",
+  "phrase": "cat dad rent paid in purrs",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123380"
+  }
  },
  {
   "id": 25,
   "file": "photonpress-25.png",
-  "title": "Cocoa Club / Blanket Division / Winter Season",
+  "title": "Cocoa Club Blanket Division Winter Season",
   "tags": [
    "cocoa lover",
    "cozy winter sweater",
@@ -309,16 +331,18 @@
    "winter"
   ],
   "main_tag": "cocoa lover",
-  "description": "Join the club that knows the best part of winter happens under a blanket. This design design features a vintage-style membership badge reading Cocoa Club, Blanket Division, Winter Season, printed in warm cream and caramel tones on a deep cocoa-brown garment for a rich, cozy look.",
+  "description": "Join the club that knows the best part of winter happens under a blanket. This design features a vintage-style membership badge reading Cocoa Club, Blanket Division, Winter Season, printed in warm cream and caramel tones on a deep cocoa-brown garment for a rich, cozy look.",
   "default_color": "#3B2A24",
-  "phrase": "cocoa club / blanket division / winter season",
+  "phrase": "cocoa club blanket division winter season",
   "product": "sweatshirt",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123381"
+  }
  },
  {
   "id": 21,
   "file": "photonpress-21.png",
-  "title": "New Dad / Sleep Not Included - New Dad",
+  "title": "New Dad Sleep Not Included",
   "tags": [
    "new dad",
    "sleep not included",
@@ -337,14 +361,16 @@
   "main_tag": "new dad",
   "description": "Let him wear the truth. This cozy new dad design delivers a big laugh about the sleepless early weeks, with bold, clean lettering across the chest that reads NEW DAD, Sleep Not Included.",
   "default_color": "#1f2a37",
-  "phrase": "new dad / sleep not included",
+  "phrase": "new dad sleep not included",
   "product": "hoodie",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123382"
+  }
  },
  {
   "id": 20,
   "file": "photonpress-20.png",
-  "title": "Hibernation / Season / Now Open - Winter",
+  "title": "Hibernation Season Now Open",
   "tags": [
    "hibernation season",
    "cozy",
@@ -359,16 +385,18 @@
    "new year gift"
   ],
   "main_tag": "hibernation season",
-  "description": "Hibernation season is officially open, and this design design is your invitation to stay in. The warm cream and amber lettering stands out against a deep evergreen-charcoal design, so the message reads clearly without shouting.",
+  "description": "Hibernation season is officially open, and this design is your invitation to stay in. The warm cream and amber lettering stands out against a deep evergreen-charcoal design, so the message reads clearly without shouting.",
   "default_color": "#26332F",
-  "phrase": "hibernation / season / now open",
+  "phrase": "hibernation season now open",
   "product": "sweatshirt",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123384"
+  }
  },
  {
   "id": 19,
   "file": "photonpress-19.png",
-  "title": "Cat Dad / Professional Lap Provider - Cat Dad",
+  "title": "Cat Dad Professional Lap Provider",
   "tags": [
    "cat dad",
    "funny cat dad",
@@ -387,14 +415,16 @@
   "main_tag": "cat dad",
   "description": "Every cat dad knows the moment: you sit down, and suddenly you have a job. This design makes it official.",
   "default_color": "#1f2937",
-  "phrase": "cat dad / professional lap provider",
+  "phrase": "cat dad professional lap provider",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123386"
+  }
  },
  {
   "id": 15,
   "file": "photonpress-15.png",
-  "title": "Dad In Training / Sleep Not Included / Est. Year O",
+  "title": "Dad In Training Sleep Not Included Est. Year One",
   "tags": [
    "new dad",
    "first time dad",
@@ -411,14 +441,16 @@
   "main_tag": "new dad",
   "description": "Meet the unofficial uniform of every new dad running on coffee, lullabies, and about four hours of sleep. This lighthearted 'Dad in Training: Sleep Not Included' design pokes friendly fun at the first-year sleep drought, and every tired dad will see himself in it.",
   "default_color": "#22304A",
-  "phrase": "dad in training / sleep not included / est. year one",
+  "phrase": "dad in training sleep not included est. year one",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123388"
+  }
  },
  {
   "id": 14,
   "file": "photonpress-14.png",
-  "title": "Summit / Optional / Snacks Mandatory - Hiking",
+  "title": "Summit Optional Snacks Mandatory",
   "tags": [
    "funny hiking",
    "hiking gift",
@@ -438,14 +470,16 @@
   "main_tag": "funny hiking",
   "description": "Not every hike needs a mountaintop. Some days it's about the fresh air, the good company, and the moment you finally open the snack bag.",
   "default_color": "#2F4538",
-  "phrase": "summit / optional / snacks mandatory",
+  "phrase": "summit optional snacks mandatory",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123389"
+  }
  },
  {
   "id": 13,
   "file": "photonpress-13.png",
-  "title": "Fur Is Part / Of The Outfit / Cat Dad Edition",
+  "title": "Fur Is Part Of The Outfit Cat Dad Edition",
   "tags": [
    "cat dad",
    "cat dad gift",
@@ -463,14 +497,16 @@
   "main_tag": "cat dad",
   "description": "You've accepted it: cat hair is now a permanent accessory. This design says it for you, quietly and with a straight face.",
   "default_color": "#1F2326",
-  "phrase": "fur is part / of the outfit / cat dad edition",
+  "phrase": "fur is part of the outfit cat dad edition",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123391"
+  }
  },
  {
   "id": 10,
   "file": "photonpress-10.png",
-  "title": "Dirt Under My Nails / Peace In My Head - Gardening",
+  "title": "Dirt Under My Nails Peace In My Head",
   "tags": [
    "gardening",
    "gardener gift",
@@ -489,14 +525,16 @@
   "main_tag": "gardening",
   "description": "Some of the best thinking happens knee-deep in the flower bed. This gardening design celebrates that quiet, grounding feeling you get when your hands are in the soil and your mind finally slows down.",
   "default_color": "#2F3B33",
-  "phrase": "dirt under my nails / peace in my head",
+  "phrase": "dirt under my nails peace in my head",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123392"
+  }
  },
  {
   "id": 9,
   "file": "photonpress-9.png",
-  "title": "Your Lungs / Have My / Full Attention / Respirator",
+  "title": "Your Lungs Have My Full Attention Respiratory",
   "tags": [
    "respiratory therapist",
    "rt gift",
@@ -515,14 +553,16 @@
   "main_tag": "respiratory therapist",
   "description": "Show your patients, and your coworkers, exactly where your focus lives. This reassuring, slightly cheeky design is made for respiratory therapists who take every breath seriously and still have a sense of humor about it.",
   "default_color": "#1F3A4D",
-  "phrase": "your lungs / have my / full attention / respiratory therapist",
+  "phrase": "your lungs have my full attention respiratory therapist",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123394"
+  }
  },
  {
   "id": 7,
   "file": "photonpress-7.png",
-  "title": "Fur On My Pants / Is A / Love Language / Proud Cat",
+  "title": "Fur On My Pants Is A Love Language Proud Cat Dad",
   "tags": [
    "cat dad",
    "cat dad gift",
@@ -540,8 +580,10 @@
   "main_tag": "cat dad",
   "description": "Some people see fur on your pants. You see proof that you're deeply loved by a very picky roommate.",
   "default_color": "#2B3A4A",
-  "phrase": "fur on my pants / is a / love language / proud cat dad",
+  "phrase": "fur on my pants is a love language proud cat dad",
   "product": "tee",
-  "uploaded": {}
+  "uploaded": {
+   "teepublic": "https://www.teepublic.com/t-shirt/103123396"
+  }
  }
 ]
