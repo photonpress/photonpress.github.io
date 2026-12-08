@@ -585,5 +585,33 @@
   "uploaded": {
    "teepublic": "https://www.teepublic.com/t-shirt/103123396"
   }
+ },
+ {
+  "id": 65,
+  "file": "photonpress-65.png",
+  "title": "Silent Paws - Winter Pine Forest Doe",
+  "tags": [
+   "cat dad",
+   "silent paws decor",
+   "elegant script gift",
+   "midnight forest art",
+   "holiday cat lover",
+   "winter night",
+   "pet themed",
+   "cozy holiday gift",
+   "cat dad christmas",
+   "silhouette deer",
+   "night sky decor",
+   "festive cat present",
+   "winter forest",
+   "deer",
+   "pine trees"
+  ],
+  "main_tag": "cat dad",
+  "description": "Celebrate the quiet magic of winter with this handcrafted design. The sleek \"Silent Paws\" script in flowing Great Vibes adds a touch of elegance, while a midnight\u2011blue pine forest and a moonlit doe silhouette create a serene holiday scene.",
+  "default_color": "#ffffff",
+  "phrase": "silent paws",
+  "product": "ornament",
+  "uploaded": {}
  }
 ]
