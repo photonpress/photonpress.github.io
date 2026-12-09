@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Weekly Meal Prep Portion Calculator: Scaling Recipes to Grocery Quantities | PhotonPress</title><meta name="description" content="Calculate raw grocery weights for proteins, grains, and vegetables based on target cooked meal prep portions and shrinkage factors."><link rel="canonical" href="https://photonpress.github.io/weekly-meal-prep-portion-calculator-scaling-recipes-to-groce/"><link rel="icon" href="/assets/mark.svg" type="image/svg+xml"><meta property="og:title" content="Weekly Meal Prep Portion Calculator: Scaling Recipes to Grocery Quantities | PhotonPress"><meta property="og:description" content="Calculate raw grocery weights for proteins, grains, and vegetables based on target cooked meal prep portions and shrinkage factors."><meta property="og:image" content="https://photonpress.github.io/assets/logo.svg"><meta property="og:url" content="https://photonpress.github.io/weekly-meal-prep-portion-calculator-scaling-recipes-to-groce/"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/site.css"></head><body><header class="site-header"><div class="wrap nav"><a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="34" height="34"><span>Photon<b>Press</b></span></a><nav><a href="/shop/">Shop</a><a href="/guides/">Gift guides</a><a href="/tools/" aria-current="page">Free tools</a><a href="/about/">About</a></nav><a class="btn small" href="https://www.etsy.com/shop/PhotonPress" rel="noopener">Etsy shop &rarr;</a></div></header><section class="page"><div class="wrap narrow"><div class="crumbs"><a href="/tools/">Free tools</a></div><main class="article"><h1>Weekly Meal Prep Portion Calculator: Scaling Recipes to Grocery Quantities</h1><style>:root{--bg:#f8fafc;--card:#ffffff;--border:#e2e8f0;--text:#0f172a;--muted:#64748b;--primary:#2563eb;--primary-hover:#1d4ed8;--accent:#f1f5f9;--radius:8px}*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding:20px}.container{max-width:900px;margin:0 auto}.header{margin-bottom:24px}.header h1{font-size:1.875rem;font-weight:700;color:var(--text);margin-bottom:8px}.header p{color:var(--muted);font-size:0.975rem}.tool{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:0 1px 3px rgba(0,0,0,0.05);margin-bottom:32px}.grid{display:grid;grid-template-columns:1fr;gap:20px}@media(min-width:640px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)}}.form-group{margin-bottom:16px}.form-group label{display:block;font-size:0.875rem;font-weight:600;margin-bottom:6px;color:var(--text)}.form-group select,.form-group input{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:var(--radius);font-size:0.95rem;background:#fff;color:var(--text)}.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--primary);ring:2px var(--primary)}table{width:100%;border-collapse:collapse;margin-top:16px;font-size:0.9rem}th,td{padding:12px;text-align:left;border-bottom:1px solid var(--border)}th{background:var(--accent);font-weight:600;color:var(--text)}tr:last-child td{border-bottom:none}.unit-toggle{display:inline-flex;background:var(--accent);border-radius:var(--radius);padding:4px;margin-bottom:16px}.unit-toggle button{border:none;background:transparent;padding:6px 16px;border-radius:calc(var(--radius) - 2px);font-weight:600;font-size:0.85rem;cursor:pointer;color:var(--muted)}.unit-toggle button.active{background:#fff;color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,0.1)}.summary-box{background:var(--accent);border-radius:var(--radius);padding:16px;margin-top:20px}.summary-box h3{font-size:1rem;margin-bottom:8px}.summary-box ul{list-style-type:square;padding-left:20px;color:var(--text);font-size:0.95rem}.content-section{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;margin-bottom:24px}.content-section h2{font-size:1.3rem;margin-bottom:12px}.content-section p{margin-bottom:12px;color:var(--text)}.content-section ul{margin-left:20px;margin-bottom:12px}</style><div class="container"><div class="header"><h1>Weekly Meal Prep Portion Calculator</h1><p>Convert cooked meal portion targets into raw grocery shopping weights, accounting for moisture loss, yield factors, and raw-to-cooked expansion.</p></div><div class="tool"><div class="unit-toggle"><button type="button" id="btn-us" class="active">US (Ounces / Pounds)</button><button type="button" id="btn-metric">Metric (Grams / Kilograms)</button></div><div class="form-group"><label for="meal-count">Number of Prepped Meals</label><input type="number" id="meal-count" min="1" max="50" value="5"></div><div class="grid grid-3"><div class="form-group"><label for="protein-type">Protein Type</label><select id="protein-type"><option value="chicken_breast">Chicken Breast (Boneless/Skinless)</option><option value="ground_beef_80">Ground Beef (80/20)</option><option value="ground_beef_90">Ground Beef (90/10)</option><option value="salmon">Salmon Fillet</option><option value="tofu">Tofu (Firm)</option><option value="custom_protein">Custom Yield %</option></select></div><div class="form-group"><label for="protein-cooked">Cooked Target / Meal</label><input type="number" id="protein-cooked" min="0" step="0.1" value="6"></div><div class="form-group" id="protein-yield-group" style="display:none;"><label for="protein-yield">Protein Cooked Yield %</label><input type="number" id="protein-yield" min="10" max="150" value="75"></div></div><div class="grid grid-3"><div class="form-group"><label for="carb-type">Carbohydrate / Grain Type</label><select id="carb-type"><option value="white_rice">White Rice (Long Grain)</option><option value="brown_rice">Brown Rice</option><option value="quinoa">Quinoa</option><option value="oats">Rolled Oats</option><option value="pasta">Dry Pasta</option><option value="sweet_potato">Sweet Potato (Baked)</option><option value="custom_carb">Custom Yield %</option></select></div><div class="form-group"><label for="carb-cooked">Cooked Target / Meal</label><input type="number" id="carb-cooked" min="0" step="0.1" value="150"></div><div class="form-group" id="carb-yield-group" style="display:none;"><label for="carb-yield">Carb Cooked Yield %</label><input type="number" id="carb-yield" min="10" max="400" value="250"></div></div><div class="grid grid-3"><div class="form-group"><label for="veg-type">Vegetable Type</label><select id="veg-type"><option value="broccoli">Broccoli (Roasted/Steamed)</option><option value="spinach">Spinach (Sautéed)</option><option value="zucchini">Zucchini (Roasted)</option><option value="mixed_veg">Mixed Veggies (Steamed)</option><option value="custom_veg">Custom Yield %</option></select></div><div class="form-group"><label for="veg-cooked">Cooked Target / Meal</label><input type="number" id="veg-cooked" min="0" step="0.1" value="100"></div><div class="form-group" id="veg-yield-group" style="display:none;"><label for="veg-yield">Veg Cooked Yield %</label><input type="number" id="veg-yield" min="10" max="150" value="85"></div></div><div class="summary-box"><h3>Grocery Shopping List Summary</h3><table><thead><tr><th>Ingredient</th><th>Per Meal (Cooked)</th><th>Per Meal (Raw)</th><th>Total Raw to Buy</th></tr></thead><tbody id="results-body"></tbody></table></div></div><div class="content-section"><h2>Understanding Raw vs. Cooked Weights in Meal Prep</h2><p>When prepping meals for the week, macro targets are based on cooked weights on your plate, but groceries must be purchased raw. Cooked weight differs from raw weight due to water loss or water absorption during cooking:</p><ul><li><strong>Proteins (Shrinkage):</strong> Meat, poultry, and fish lose 15% to 30% of their total mass through water evaporation and fat rendering. You need to buy <em>more</em> raw protein weight than your cooked goal.</li><li><strong>Grains & Starches (Expansion):</strong> Dry grains such as rice, quinoa, and pasta absorb water, expanding to 2 to 3 times their dry weight. You need to buy <em>less</em> raw weight than your cooked goal.</li><li><strong>Vegetables (Shrinkage):</strong> Roasting or sautéing drives out water (high volume loss), while light steaming retains more moisture.</li></ul></div><div class="content-section"><h2>Standard Cooked Yield Reference Factors</h2><p>This calculator uses standard raw-to-cooked yield percentages [VERIFY]. Formula: <code>Raw Weight = Cooked Target Weight / (Yield Percentage / 100)</code></p><ul><li><strong>Chicken Breast (Baked/Grilled):</strong> ~75% yield (100g raw yields ~75g cooked)</li><li><strong>Ground Beef 80/20:</strong> ~70% yield (fat loss + moisture loss)</li><li><strong>Ground Beef 90/10:</strong> ~75-80% yield</li><li><strong>White Rice:</strong> ~300% yield (100g dry yields ~300g cooked)</li><li><strong>Brown Rice / Quinoa:</strong> ~250% yield (100g dry yields ~250g cooked)</li><li><strong>Dry Pasta:</strong> ~225% yield (100g dry yields ~225g cooked)</li><li><strong>Leafy Greens (Spinach):</strong> ~30-40% cooked yield due to extreme water loss</li></ul></div></div><script type="module">
+const yieldFactors = {
+  chicken_breast: 75,
+  ground_beef_80: 70,
+  ground_beef_90: 78,
+  salmon: 80,
+  tofu: 85,
+  white_rice: 300,
+  brown_rice: 250,
+  quinoa: 250,
+  oats: 250,
+  pasta: 225,
+  sweet_potato: 85,
+  broccoli: 85,
+  spinach: 35,
+  zucchini: 80,
+  mixed_veg: 90
+};
+
+let currentUnit = 'us'; // 'us' (oz) or 'metric' (g)
+
+const btnUs = document.getElementById('btn-us');
+const btnMetric = document.getElementById('btn-metric');
+const mealCountInput = document.getElementById('meal-count');
+
+const proteinType = document.getElementById('protein-type');
+const proteinCooked = document.getElementById('protein-cooked');
+const proteinYield = document.getElementById('protein-yield');
+const proteinYieldGroup = document.getElementById('protein-yield-group');
+
+const carbType = document.getElementById('carb-type');
+const carbCooked = document.getElementById('carb-cooked');
+const carbYield = document.getElementById('carb-yield');
+const carbYieldGroup = document.getElementById('carb-yield-group');
+
+const vegType = document.getElementById('veg-type');
+const vegCooked = document.getElementById('veg-cooked');
+const vegYield = document.getElementById('veg-yield');
+const vegYieldGroup = document.getElementById('veg-yield-group');
+
+const resultsBody = document.getElementById('results-body');
+
+function setUnit(unit) {
+  currentUnit = unit;
+  if (unit === 'us') {
+    btnUs.classList.add('active');
+    btnMetric.classList.remove('active');
+    if (proteinCooked.value == 170) proteinCooked.value = 6;
+    if (carbCooked.value == 150) carbCooked.value = 5;
+    if (vegCooked.value == 100) vegCooked.value = 3.5;
+  } else {
+    btnMetric.classList.add('active');
+    btnUs.classList.remove('active');
+    if (proteinCooked.value == 6) proteinCooked.value = 170;
+    if (carbCooked.value == 5) carbCooked.value = 150;
+    if (vegCooked.value == 3.5) vegCooked.value = 100;
+  }
+  calculate();
+}
+
+btnUs.addEventListener('click', () => setUnit('us'));
+btnMetric.addEventListener('click', () => setUnit('metric'));
+
+[proteinType, carbType, vegType].forEach(select => {
+  select.addEventListener('change', () => {
+    proteinYieldGroup.style.display = proteinType.value === 'custom_protein' ? 'block' : 'none';
+    carbYieldGroup.style.display = carbType.value === 'custom_carb' ? 'block' : 'none';
+    vegYieldGroup.style.display = vegType.value === 'custom_veg' ? 'block' : 'none';
+    calculate();
+  });
+});
+
+[mealCountInput, proteinCooked, proteinYield, carbCooked, carbYield, vegCooked, vegYield].forEach(input => {
+  input.addEventListener('input', calculate);
+});
+
+function getYield(typeSelect, customInput) {
+  if (typeSelect.value.startsWith('custom')) {
+    return parseFloat(customInput.value) || 100;
+  }
+  return yieldFactors[typeSelect.value] || 100;
+}
+
+function formatWeight(amountInUnit) {
+  const unitLabel = currentUnit === 'us' ? 'oz' : 'g';
+  if (currentUnit === 'us') {
+    const lbs = amountInUnit / 16;
+    if (lbs >= 1) {
+      return `${amountInUnit.toFixed(1)} oz (${lbs.toFixed(2)} lbs)`;
+    }
+    return `${amountInUnit.toFixed(1)} oz`;
+  } else {
+    const kg = amountInUnit / 1000;
+    if (kg >= 1) {
+      return `${Math.round(amountInUnit)} g (${kg.toFixed(2)} kg)`;
+    }
+    return `${Math.round(amountInUnit)} g`;
+  }
+}
+
+function calculate() {
+  const meals = parseInt(mealCountInput.value) || 0;
+  const unitLabel = currentUnit === 'us' ? 'oz' : 'g';
+
+  const items = [
+    {
+      name: proteinType.options[proteinType.selectedIndex].text.split(' (')[0],
+      cooked: parseFloat(proteinCooked.value) || 0,
+      yieldPct: getYield(proteinType, proteinYield)
+    },
+    {
+      name: carbType.options[carbType.selectedIndex].text.split(' (')[0],
+      cooked: parseFloat(carbCooked.value) || 0,
+      yieldPct: getYield(carbType, carbYield)
+    },
+    {
+      name: vegType.options[vegType.selectedIndex].text.split(' (')[0],
+      cooked: parseFloat(vegCooked.value) || 0,
+      yieldPct: getYield(vegType, vegYield)
+    }
+  ];
+
+  resultsBody.innerHTML = '';
+
+  items.forEach(item => {
+    if (item.cooked <= 0) return;
+    const rawPerMeal = item.cooked / (item.yieldPct / 100);
+    const totalRaw = rawPerMeal * meals;
+
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><strong>${item.name}</strong></td>
+      <td>${item.cooked} ${unitLabel}</td>
+      <td>${formatWeight(rawPerMeal)}</td>
+      <td><strong>${formatWeight(totalRaw)}</strong></td>
+    `;
+    resultsBody.appendChild(tr);
+  });
+}
+
+calculate();
+</script>
+<p class="updated">Updated 2026-12-08</p></main></div></section><footer class="site-footer"><div class="wrap"><div class="foot"><div><a class="brand" href="/" style="color:#fff"><img src="/assets/mark.svg" alt="" width="30" height="30"><span>Photon<b>Press</b></span></a><p>Original type-led tees, mugs, ornaments and printable planners. Printed to order in the US, sold on Etsy and TeePublic, Redbubble.</p></div><div><h4>Shop</h4><ul><li><a href="/shop/#apparel">Apparel</a></li><li><a href="/shop/#gifts">Mugs &amp; ornaments</a></li><li><a href="/shop/#printables">Printables</a></li><li><a href="https://www.etsy.com/shop/PhotonPress" rel="noopener">Our Etsy shop</a></li><li><a href="https://www.teepublic.com/user/photonpress" rel="noopener">TeePublic store</a></li><li><a href="https://www.redbubble.com/people/sengmubashir/shop" rel="noopener">Redbubble store</a></li></ul></div><div><h4>PhotonPress</h4><ul><li><a href="/guides/">Gift guides</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li></ul></div></div><p class="fine">&copy; 2026 PhotonPress. The term &#x27;Etsy&#x27; is a trademark of Etsy, Inc. This site uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p></div></footer></body></html>
