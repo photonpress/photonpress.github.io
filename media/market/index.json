@@ -613,5 +613,81 @@
   "phrase": "silent paws",
   "product": "ornament",
   "uploaded": {}
+ },
+ {
+  "id": 75,
+  "file": "photonpress-75.png",
+  "title": "Fifty Vintage Tone Peak Performance",
+  "tags": [
+   "50th birthday",
+   "fifty birthday",
+   "vintage tone",
+   "peak performance top",
+   "turning 50 apparel",
+   "retro athletic",
+   "milestone birthday",
+   "varsity letter",
+   "50 year old",
+   "dad 50th birthday",
+   "mom 50th birthday",
+   "half century gift",
+   "celebrate fifty"
+  ],
+  "main_tag": "50th birthday",
+  "description": "Step into your fifth decade with confident style in this retro varsity Fifty design. Designed for anyone reaching the big five-zero at the top of their game, this design pairs classic athletic lettering with a spirited message that celebrates five decades of excellence.",
+  "default_color": "#1A2530",
+  "phrase": "fifty vintage tone peak performance",
+  "product": "tee",
+  "uploaded": {}
+ },
+ {
+  "id": 74,
+  "file": "photonpress-74.png",
+  "title": "On Night Duty Paced Three Miles In The Hallway",
+  "tags": [
+   "funny new dad",
+   "night duty",
+   "first time father",
+   "tired dad gift",
+   "baby shower present",
+   "new parent clothing",
+   "sleep deprived dad",
+   "postpartum dad gifts",
+   "expecting father",
+   "dad life",
+   "newborn night shift",
+   "new dad"
+  ],
+  "main_tag": "funny new dad",
+  "description": "Navigate the 3 AM routine in unmatched comfort with this relatable new dad design. Tailored specifically for first-time fathers putting in serious hallway mileage, this cozy design captures the solidarity of late-night soothing sessions.",
+  "default_color": "#1F2937",
+  "phrase": "on night duty paced three miles in the hallway",
+  "product": "hoodie",
+  "uploaded": {}
+ },
+ {
+  "id": 73,
+  "file": "photonpress-73.png",
+  "title": "Nap Specialist Under Feline Direction",
+  "tags": [
+   "cat dad",
+   "funny cat owner gift",
+   "cozy cat dad sweater",
+   "vintage badge jumper",
+   "cat father apparel",
+   "pet lover loungewear",
+   "sleepy cat papa",
+   "feline direction top",
+   "birthday",
+   "cat nap",
+   "retro pet",
+   "cat lover fleece"
+  ],
+  "main_tag": "cat dad",
+  "description": "Claim your rightful title as the chief snoozer with this charming vintage badge design. Tailored for devoted cat dads who know exactly who calls the shots on the couch, this cozy design blends gentle pet humor with effortless everyday style.",
+  "default_color": "#2B3A36",
+  "phrase": "nap specialist under feline direction",
+  "product": "sweatshirt",
+  "uploaded": {}
  }
 ]
